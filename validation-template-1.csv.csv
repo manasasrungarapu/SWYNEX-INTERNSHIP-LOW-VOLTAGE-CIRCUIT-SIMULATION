@@ -1,4 +1,0 @@
-test_id,test_case,expected,observed,pass_fail,evidence
-T01,Normal input,"CASE-0001: I=3.1771 mA, V_load=2.4877 V, P_load=7.9039 mW",,,
-T02,Missing or empty input,Reject / raise validation error on missing or empty input (no silent NaN),,,
-T03,Constraint violation,"Reject / flag constraint violation (non-positive V, R_s, R_L, or tolerance)",,,
