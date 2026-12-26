@@ -1,7 +1,7 @@
 SWYNEX-INTERNSHIP-LOW-VOLTAGE-CIRCUIT-SIMULATION ( ID : SWX-2026-007617 )
 TASK-2 : MODEL CURCUIT
 
-IN task 2, I started by reviewing the data dictionary and the 24 synthetic practice cases, which gave voltage, series resistance, load resistance and tolerance values. I modeled it as a series voltage-diving circuit and calculated the theoretical total resistance, loop current, load voltage, load power and tolerance bounds
+In task 2, I started by reviewing the data dictionary and the 24 synthetic practice cases, which gave voltage, series resistance, load resistance and tolerance values. I modeled it as a series voltage-diving circuit and calculated the theoretical total resistance, loop current, load voltage, load power and tolerance bounds
 
 Tools used : Simulator name and version 
 
