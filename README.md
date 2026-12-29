@@ -4,5 +4,4 @@ The main objective of this task was to create a simple DC series circuit and und
 The expected current is approximately 3.1771 milliamps, and the expected load voltage is approximately 2.4877 volts.
 Finally, I learned how to design a basic circuit, perform calculations and understand DC circuit simulation using LTspice.This task improved my practical knowledge of electrical circuit modelling.
 
-Tools used : LTspice ( Software ) , VS code , CSV , python and GitHub 
-
+Software : LTspice
