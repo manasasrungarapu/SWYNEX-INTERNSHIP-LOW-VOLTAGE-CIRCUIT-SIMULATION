@@ -4,8 +4,8 @@ In task 2, I started by reviewing the data dictionary and the 24 synthetic pract
 
 Tools used : 
 
-i.LTspice – Circuit design and simulation.
-ii.Python – Theoretical calculations and result comparison.
+i.LTspice – Circuit design and simulation
+ii.Python – Theoretical calculations and result comparison
 iii.GitHub – Project documentation and portfolio presentation.
 
 Inputs and Files : Clearly identify input files (label any sample data as synthetic) and output files 
