@@ -1,6 +1,8 @@
 SWYNEX TECHNOLOGY INTERN (ID-SWX-2026-007617)
 
-In task 2, I started by reviewing the data dictionary and the 24 synthetic practice cases, which gave voltage, series resistance, load resistance and tolerance values. I modeled it as a series voltage-diving circuit and calculated the theoretical total resistance, loop current, load voltage, load power and tolerance bounds
+The main objective of this task was to create a simple DC series circuit and understand its electrical behaviour through simulation.For this project, I used a 4V DC source, a 476-ohm series resistor and a 783-ohm load resistor.First, I calculated the total resistance using Ohm's Law. Then I calculated the circuit current, load voltage and total power.After completing the theoretical calculations, I created the same circuit in LTspice. I connected the components in series and used DC operating-point analysis to check the circuit values.
+The expected current is approximately 3.1771 milliamps, and the expected load voltage is approximately 2.4877 volts.
+Finally, I learned how to design a basic circuit, perform calculations and understand DC circuit simulation using LTspice.This task improved my practical knowledge of electrical circuit modelling.
 
 Tools used : LTspice ( Software ) , VS code , CSV , python and GitHub 
 
