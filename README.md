@@ -6,10 +6,3 @@ Finally, I learned how to design a basic circuit, perform calculations and under
 
 Tools used : LTspice ( Software ) , VS code , CSV , python and GitHub 
 
-Inputs and Files : Clearly identify input files (label any sample data as synthetic) and output files 
-
-Steps : Brief walkthrough of how to open and run the simulation schematic 
-
-Assumptions : Ideal components (zero wire resistance, constant temperature, exact resistance tolerance, ideal voltage/ current sources)
-
-Limitations: Differences between the ideal simulation and a real world physical circuit (ex: component tolerance power rating limits , thermal noise ,lead resistance)
